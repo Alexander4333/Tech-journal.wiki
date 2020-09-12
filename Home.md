@@ -1,0 +1,4 @@
+# Alexander's Tech-journal 
+## Course Journal
+
+* [[Sys 140-01]]
