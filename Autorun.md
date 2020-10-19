@@ -13,6 +13,8 @@ https://www.file.net/process/raui.exe.html
 * this is something i loaded in myself it rates it 45% dangerous if found in the C windows folder
 * This is utility that i use to connect my virtual machine to the internet. 
 
+
+
 EzTiltPenSrvc	Elan EzTiltPen Agent	(Not verified) ELAN	c:\program files\elan\eztiltpen\eztiltpenagent.exe	5/17/2018 4:38 AM	
 https://www.hybrid analysis.com/sample/5a73c7bb2fb25e8fe16b82b6f711c2216d377a2db4b61a009799dd27e34b44bf/5c61d7a97ca3e12588412ca8
 
@@ -31,3 +33,8 @@ jump to image takes me to the application
 process explorer takes me to the application process explorer
 search online takes me to online about it
 properties takes me to the details about the application
+
+ **5. Export the results of autoruns into a CSV file (you will need to download the commandline version of autoruns). Upload the CSV file as a separate file when you submit your link for this assignment**
+
+
+
