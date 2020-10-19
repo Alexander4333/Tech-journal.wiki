@@ -21,4 +21,13 @@ its a touch pen for my computer.
 
 **CITE the source(s) where you found the response to the question above.**
 
-**4. Right-click on a startup entry. What options are available to you? What do they mean?  In the screenshot below, I did a right-click on the entry “Java” the questions “What do they mean?” is asking what the options in the context menu mean (“Delete”, “Copy”, etc.)**
+**4. Right-click on a startup entry. What options are available to you? What do they mean?  In the screenshot below, I did a right-click on the entry “Java” the questions “What do they mean?”
+
+ is asking what the options in the context menu mean (“Delete”, “Copy”, etc.)**
+there is copy to copy the entry's. 
+delete is to delete out of registry
+jump to entry takes you to the registry editor 
+jump to image takes me to the application 
+process explorer takes me to the application process explorer
+search online takes me to online about it
+properties takes me to the details about the application
