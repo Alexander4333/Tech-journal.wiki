@@ -5,3 +5,5 @@
 
 * [autorun](https://github.com/Alexander4333/Tech-journal/wiki/Autorun)
  notes
+
+* [Disk Utilities](https://github.com/Alexander4333/Tech-journal/wiki/Disk-Utilities)
