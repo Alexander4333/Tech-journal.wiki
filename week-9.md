@@ -1,6 +1,6 @@
-[LABS](https://github.com/Alexander4333/Tech-journal/wiki/LAB-9)
+* [LABS](https://github.com/Alexander4333/Tech-journal/wiki/LAB-9)
 
-Exporling networking tools
+* Exporling networking tools
 
-TCP - veiw
+* TCP - veiw
 
