@@ -1,1 +1,1 @@
-LAB
+[LAB 9](https://github.com/Alexander4333/Tech-journal/wiki/LAB-9)LAB
