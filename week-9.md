@@ -1,6 +1,12 @@
-* [LABS](https://github.com/Alexander4333/Tech-journal/wiki/LAB-9)
-
-* Exporling networking tools
+ 
+LABS
+* [Exporling networking tools](https://github.com/Alexander4333/Tech-journal/wiki/LAB-9)
 
 * TCP - veiw
 
+Week notes
+
+* Weeks 9 notes
+
+Tech journal
+* NOTES
