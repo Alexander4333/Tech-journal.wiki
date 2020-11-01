@@ -6,7 +6,7 @@ LABS
 
 Week notes
 
-* Weeks 9 notes
+* [week 9 Notes](https://github.com/Alexander4333/Tech-journal/wiki/week-9-journal-notes)
 
 Tech journal
 * NOTES
