@@ -32,5 +32,103 @@ SUBMISSION: If you were told the "SCOPE" of your scan is all hosts within the su
 
 **192.168.4.1 - 192.168.4.254**
 
+SUBMISSION: What is the nmap command displayed in the Command window?
+**nmap -T4 -F 184.171.149.25/24**
+
+SUBMISSION: Look at the Nmap Options Summary Page. What does the option –sn specify? 
+**-sn: Ping Scan - disable port scan**
+
+Click Scan and wait for your scan to complete. Provide a synopsis of your results including:
+
+1) the number of hosts scanned
+256 addresses
+
+2) the number that are up
+256 IP addresses (23 hosts up
+
+3) how long the scan took.
+25.37
+
+**Quick Scan**
+
+Change the Profile to Quick Scan.
+
+SUBMISSION:What is the nmap command displayed in the Command window?
+nmap -T4 -F 184.171.149.25/24
+
+SUBMISSION: Look at the Nmap Options Summary Page. What do the options –T4 and -F mean?
+ -F: Fast mode - Scan fewer ports than the default scan
+  -T<0-5>: Set timing template (higher is faster)
+
+SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results 
+(use the table below) including:
+
+1) the number of hosts scanned
+256 ip addresses
+2) the number that are up
+10 hosts
+3) how long the scan took
+26.98
+4) explain what is different about these results versus the ping scan.  Provide details in your response.  What specifically is different?
+shorter amount of time and same amount of people to scan. the ping on gave me if there was a device there and type of device on the MAC addresses. the quick scan looked for open ports
+100 ports scan
+
+**Regular Scan**
+Click the Scan menu and open a new Window. Set your target to the same range used above and set the Profile to Regular Scan.
+
+SUBMISSION: What is the nmap command displayed in the Command window? 
+nmap 184.171.149.25/24
+
+SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results including:
+
+1) the number of hosts scanned
+256 ip addresses
+2) the number that are up
+19 hosts
+3) how long the scan took
+83.27 seconds
+4) The synopsis for this section must compare the results with the results from above and emphasize any differences. (What differences are there between this scan and the “Quick Scan.”) 
+
+a lot more detail on how many people are on and services. same amount of people to scan. 
+1000 ports scan
+
+
+SUBMISSION: Choose each of these profiles and record the nmap commands. Use the Options Summary Page to compare the options used by each.
+Intense Scan
+Command
+nmap -T4 -A -v
+
+-A option
+ -A: Enable OS detection, version detection, script scanning, and traceroute
+
+-v option
+ -v: Increase verbosity level (use -vv or more for greater effect)
+
+
+
+Quick Scan Plus 
+Command
+nmap -sV -T4 -O -F --version-light
+
+-sV option
+  -sV: Probe open ports to determine service/version info
+
+-O option
+-O: Enable OS detection
+
+--version-light
+ --version-light: Limit to most likely probes (intensity 2)
+
+
+Click the Scan menu and open a new Window. Set your target to the same range used above and set the Profile to Quick Scan Plus
+
+Click Scan and wait for your scan to complete.
+
+Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).
+184.171.149.7 has 3 ports open  it appears to be someone wireless card AzureWave Technology
+
+Why did we start this assignment with a ping scan first?
+to limit the longer scans to interesting hosts
+
 
 
