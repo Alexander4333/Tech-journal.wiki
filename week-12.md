@@ -1,1 +1,1 @@
-securing windows 10 VM
+* [securing windows 10 VM](https://github.com/Alexander4333/Tech-journal/wiki/google-docs-VM)
