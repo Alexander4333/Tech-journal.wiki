@@ -1,3 +1,4 @@
+<pre>
 :TKT
 set /p TKTNUM=What is the ticket number for this report? (e.g. 0001):
 ECHO You entered: "%TKTNUM%"
@@ -45,3 +46,4 @@ echo "Collecting Prefetch"
 
 echo "Collecting USB"
 \tools\USBDeview.exe /stext "%resultsDir%\USB.txt"
+</pre>
