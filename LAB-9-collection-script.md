@@ -30,7 +30,7 @@ echo "Collecting process list"
 \sysinternal\pslist  > "%resultsDir%\pslist.txt"
 
 echo "Collecting process info"
-\sysinternal\psinfo  > "%resultsDir%\psinfo.txt"
+\sysinternal\psinfo -h -s  > "%resultsDir%\psinfo.txt"
 
 echo "Collecting browsing history"
 \tools\BrowsingHistoryView.exe /stext "%resultsDir%\browsing_histoy.txt"
