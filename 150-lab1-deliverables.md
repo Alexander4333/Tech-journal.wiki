@@ -8,4 +8,7 @@ deliverable 2: ipconfig/all
       DNS Servers:      192.168.86.1
 
 deliverable 3: ping 192.168.86.1
+![image](https://user-images.githubusercontent.com/71094171/106401666-5ccbe080-63f3-11eb-95d0-e3af95bf97d3.png)
+
+deliverable 4: ping www.google.com
 
