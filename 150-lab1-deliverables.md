@@ -11,4 +11,10 @@ deliverable 3: ping 192.168.86.1
 ![image](https://user-images.githubusercontent.com/71094171/106401666-5ccbe080-63f3-11eb-95d0-e3af95bf97d3.png)
 
 deliverable 4: ping www.google.com
+![image](https://user-images.githubusercontent.com/71094171/106401735-b7653c80-63f3-11eb-8f97-465184fa2785.png)
+
+deliverable 5: 10 hops to www.google.com
+
+deliverable 6: 
+
 
