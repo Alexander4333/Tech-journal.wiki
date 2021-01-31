@@ -16,5 +16,6 @@ deliverable 4: ping www.google.com
 deliverable 5: 10 hops to www.google.com
 
 deliverable 6: 
+![image](https://user-images.githubusercontent.com/71094171/106401811-293d8600-63f4-11eb-9aa5-944c00801425.png)
 
 
