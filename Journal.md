@@ -1,0 +1,7 @@
+*Ipconfig
+ 
+*ping
+
+*tracert
+
+*nslookup
