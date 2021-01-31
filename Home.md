@@ -2,3 +2,5 @@
 ## Course Journal
 
 * [[Sys 140-01]]
+
+* [[net 150]]
