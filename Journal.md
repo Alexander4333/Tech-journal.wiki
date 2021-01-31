@@ -1,7 +1,7 @@
-*Ipconfig
+*[[Ipconfig]]
  
-*ping
+*[[ping]]
 
-*tracert
+*[[tracert]]
 
-*nslookup
+*[[nslookup]]
