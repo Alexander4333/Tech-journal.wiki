@@ -23,5 +23,12 @@ deliverable 7: nslookup
       there are 15 ipv4 and 4 ipv6
 
 deliverable 8: 
+![image](https://user-images.githubusercontent.com/71094171/106404346-817a8500-6400-11eb-88e3-e4dedd78109d.png)
+
+deliverable 9: 
+       name server: www.champlain.edu
+       one ipv4 address
+
+deliverable 10:
 
 
