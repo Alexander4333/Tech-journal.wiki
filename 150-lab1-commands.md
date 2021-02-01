@@ -5,3 +5,5 @@
 [[nslookup]]
 
 [[trace route]]
+
+[[command shell]]
