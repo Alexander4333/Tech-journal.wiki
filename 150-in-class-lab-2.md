@@ -73,6 +73,11 @@ Deliverable 8.  Provide a link to your technical journal.  Make sure you have a 
 
 this exercise was painful but fun. I had a hard time logging into the VM and changing to root in terminal. I was also having a ping problem where it woulding pick up anything. But seeing all the commands work for you is satisfying. I would rate this a 6/10
 
+https://adamtheautomator.com/ipconfig-commands/
+
+https://edu.gcfglobal.org/en/basic-computer-skills/installing-software-on-your-windows-pc/1/
+
+https://kb.netgear.com/989/Testing-network-connectivity-with-ping
 The whoami and sudo -i commands
 changing passwords
 Adding an administrative user
