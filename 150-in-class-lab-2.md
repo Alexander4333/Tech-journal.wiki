@@ -17,7 +17,7 @@ Watch the following video
 Note:  If your VM is turned off, hunt down the green power button and turn it on.  The username/password is champuser/Ch@mpl@1n!21
 Deliverable 1.   Provide a screenshot similar to the following
 
-
+![image](https://user-images.githubusercontent.com/71094171/106691487-95112180-65a1-11eb-843f-1a632324208c.png)
 
 
 
