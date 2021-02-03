@@ -26,7 +26,7 @@ Watch the following video
 Deliverable 2.  Show the output of whoami and elevate to root.  Provide a screenshot similar to the one below.
 
  
-
+![image](https://user-images.githubusercontent.com/71094171/106691586-c25dcf80-65a1-11eb-962a-c26804ebb5e8.png)
 
 
 💡You may notice that you already have an IP Address.  This is because there is a service called DHCP that is providing this information for you.  Later we will change our IP addressing scheme to static but for now, keep it as DHCP.
@@ -71,7 +71,7 @@ Deliverable 7.  Provide a screenshot of your arp cache with at least 3 complete 
 
 Deliverable 8.  Provide a link to your technical journal.  Make sure you have a reflection on this exercise as well as at least three articles.  There is a good deal to document about this lab in your technical journal such as:
 
-this exercise was painful but fun. I had a hard time logging into the VM and changing to root in terminal. But seeing all the commands work for you is satisfying. I would rate this a 6/10
+this exercise was painful but fun. I had a hard time logging into the VM and changing to root in terminal. I was also having a ping problem where it woulding pick up anything. But seeing all the commands work for you is satisfying. I would rate this a 6/10
 
 The whoami and sudo -i commands
 changing passwords
