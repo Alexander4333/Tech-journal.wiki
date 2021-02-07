@@ -30,13 +30,7 @@ Observe a simple capture - Ping your other LAN  IP addresses for the first time
 2.	Inspect the results in Wireshark
 o	Deliverable 3.  Take a screenshot showing the ARP request and ARP response from the new destination system.
 
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/71094171/107161584-9e1c3d00-696b-11eb-9d03-55ac54a2fdf5.png)
 
 o	 
 o	Deliverable 4.  What is the MAC address for the destination system? 00:50:56:b3:e2:6a
