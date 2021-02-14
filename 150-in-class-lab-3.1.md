@@ -1,0 +1,1 @@
+i first started by opening VM and getting back my wireshark and terminal. i pinged myslef to see if it was working. i also cleared the Cache from last time. in this assiment i was told to ping google.
