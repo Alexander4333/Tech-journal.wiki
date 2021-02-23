@@ -32,7 +32,18 @@ How do you enter simulation mode in Packet Tracer?
  * at the bottom right corner select simulation
 
 
+![image](https://user-images.githubusercontent.com/71094171/108793435-88a13880-7551-11eb-938b-0568fd5da14d.png)
+
 
 How do you set which types of packets you want to see in Simulation Mode?
+
+ * when you click on simulation a simulation panel will appear
+
+ * click on edit filters on the bottom left corner
+
+ * select/ deselect protocols as desired 
+
+
+
 
 
