@@ -44,6 +44,9 @@ How do you set which types of packets you want to see in Simulation Mode?
  * select/ deselect protocols as desired 
 
 
+![image](https://user-images.githubusercontent.com/71094171/108793650-06654400-7552-11eb-9c4f-fa79cfe9a532.png)
+
+
 
 
 
