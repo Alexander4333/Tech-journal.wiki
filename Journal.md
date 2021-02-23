@@ -7,3 +7,5 @@
 *[[nslookup]]
 
 *[[CLI commands]]
+
+*[[packet tracer notes]]
