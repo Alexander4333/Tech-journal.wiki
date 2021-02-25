@@ -52,6 +52,9 @@ How do you set which types of packets you want to see in Simulation Mode?
 
  * How to look at http
 
- * 
+ * ![image](https://user-images.githubusercontent.com/71094171/109088351-43aa0d00-76dd-11eb-989e-73e7288d433f.png)
+ * look at misc tab
+
+ * saving router config
 
 
