@@ -61,5 +61,5 @@ How do you set which types of packets you want to see in Simulation Mode?
 
  * enabling router ports
 
- * 
-
+ * ![image](https://user-images.githubusercontent.com/71094171/109088848-2aee2700-76de-11eb-934f-d54d53ecb202.png)
+ * to enable the port check the box that says on [top right] and config your ip address and subnet mask
