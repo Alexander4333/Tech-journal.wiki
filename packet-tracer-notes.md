@@ -57,4 +57,9 @@ How do you set which types of packets you want to see in Simulation Mode?
 
  * saving router config
 
+ * ![image](https://user-images.githubusercontent.com/71094171/109088582-ae5b4880-76dd-11eb-8181-5390ba61253e.png)
+
+ * enabling router ports
+
+ * 
 
