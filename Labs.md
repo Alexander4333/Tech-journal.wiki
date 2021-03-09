@@ -9,3 +9,5 @@
 *[[150 in class lab 4.3]]
 
 *[[150 in class lab 5.2]]
+
+*[[150 in class lab 6.1]]
