@@ -11,3 +11,5 @@
 *[[150 in class lab 5.2]]
 
 *[[150 in class lab 6.1]]
+
+*[[150 in class lab 6.2]]
