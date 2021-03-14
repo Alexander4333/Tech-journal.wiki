@@ -1,4 +1,4 @@
-* **reflections on subnetting **
+* **reflections on subnetting**
 
 These people should get paid more. 
 
