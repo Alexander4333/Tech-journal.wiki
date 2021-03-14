@@ -1,3 +1,6 @@
+I ADDED A BUNCH OF CLI COMMANDS AND SUBNETTING RESOURCES IN THE JOURNAL SECTION
+
+
 * **reflections on subnetting**
 
 These people should get paid more. 
