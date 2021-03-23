@@ -12,3 +12,6 @@
 1.  this actually assigns access pool to champ
 2. this link talks about overloads 
 3. http://www.firewall.cx/cisco-technical-knowledgebase/cisco-routers/260-cisco-router-nat-overload.html
+
+* Router#sh ip nat translations
+1. shows the nat ip translation table
