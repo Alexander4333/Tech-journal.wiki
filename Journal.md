@@ -11,3 +11,5 @@
 *[[packet tracer notes]]
 
 *[[subnetting]]
+
+*[[nat/pat]]
