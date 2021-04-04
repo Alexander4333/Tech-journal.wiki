@@ -14,6 +14,8 @@ router# copy run start                  - saves router config for reboot
 
 Router(config)# '''router rip''' 
 
-router(config)# '''verison 2'''
+router(config)# '''version 2'''
 
 router(config)# '''network 172.16.0.0''' - note this is the class full main network
+
+router# '''show ip route'''              - this the rip routing table to show all the routes been sent.
