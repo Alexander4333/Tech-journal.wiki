@@ -13,3 +13,5 @@
 *[[subnetting]]
 
 *[[nat/pat]]
+
+*[[rip version 2]]
