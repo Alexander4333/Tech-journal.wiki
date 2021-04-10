@@ -12,7 +12,7 @@ Creating VLANs on a switch
 
  
 
-               ** Step 1:** Add VLANs to switch database
+               ** step 1:** Add VLANs to switch database
 
                                 IOS commands
 
