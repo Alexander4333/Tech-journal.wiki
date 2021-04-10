@@ -12,7 +12,7 @@ Creating VLANs on a switch
 
  
 
-                Step 1: Add VLANs to switch database
+               ** Step 1:** Add VLANs to switch database
 
                                 IOS commands
 
@@ -28,7 +28,7 @@ Creating VLANs on a switch
 
                                                
 
-                Step 2:  Configure each port for the proper VLAN
+                **Step 2:**  Configure each port for the proper VLAN
 
                                                 Switch#config t
 
@@ -50,6 +50,6 @@ Creating VLANs on a switch
 
  
 
-                Step 3:  Check work
+                **Step 3:**  Check work
 
                                 Switch#  show vlan
