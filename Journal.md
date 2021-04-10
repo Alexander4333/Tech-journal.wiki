@@ -15,3 +15,4 @@
 *[[nat/pat]]
 
 *[[rip version 2]]
+*[[VLAN]]
