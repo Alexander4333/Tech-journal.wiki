@@ -17,3 +17,5 @@
 *[[rip version 2]]
 
 *[[VLAN]]
+
+*[[wireless networking]]
