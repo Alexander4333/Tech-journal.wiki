@@ -19,3 +19,5 @@
 *[[VLAN]]
 
 *[[wireless networking]]
+
+*[[DHCP]]
