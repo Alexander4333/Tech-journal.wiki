@@ -14,3 +14,6 @@ ipconfig/release: releases ip address
 
 ipconfig/renew:   it asks for a new ip address
 
+![image](https://user-images.githubusercontent.com/71094171/115161641-e4c59c00-a06c-11eb-9ac2-68cfdf7f62c4.png)
+
+
