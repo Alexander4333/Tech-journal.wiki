@@ -8,6 +8,9 @@ step 3: request     the client formally asks for the offered IP address.
 
 step 4: Acknowledge the DHCP sever formally assigns the IP address and passes back other information such as the DNS and the default gateway.
 
+this is a good explanation of DHCP
+https://docs.oracle.com/cd/E19253-01/816-4554/dhcp-overview-3/index.html#:~:text=DHCP%20servers%20that%20receive%20the,looking%20at%20the%20following%20information%3A&text=Once%20the%20server%20knows%20the,address%20appropriate%20for%20the%20client.
+
 **windows commands**
 
 ipconfig/release: releases ip address
