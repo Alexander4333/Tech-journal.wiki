@@ -1,8 +1,10 @@
 In Netstat i can run it all together like -URFE or -abefn 
 
-netstat -tupan     is helpful for client server exchanges 
+netstat -tupan  is helpful for client server exchanges 
 
 there is no -U in the windows version 
+
+good technique for filtering is piping          netstat -tupan | grep 170.14
 
 
 
