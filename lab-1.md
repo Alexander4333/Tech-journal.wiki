@@ -10,3 +10,8 @@ dev 3
 dev4
 ![image](https://user-images.githubusercontent.com/71094171/132592475-0f89e4ea-8f92-42f4-983d-89016608fb8f.png)
 
+dev5 
+I was unfamiliar with setting up the VM manually, hooking up the ethernet to the internet, and PowerShell.
+
+dev 6
+
