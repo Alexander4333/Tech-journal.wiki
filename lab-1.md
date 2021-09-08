@@ -13,5 +13,4 @@ dev4
 dev5 
 I was unfamiliar with setting up the VM manually, hooking up the ethernet to the internet, and PowerShell.
 
-dev 6
 
