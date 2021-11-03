@@ -1,0 +1,1 @@
+[apache domain join](https://github.com/Alexander4333/Tech-journal/wiki/apache-domain-join)
